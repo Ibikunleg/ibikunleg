@@ -93,25 +93,13 @@ Here are the data science and data analytics tools I use efficiently
 
 - 🔭 I’m currently working as a Power BI developer at KPMG, a Big 4 consulting firm
 - 🌱 I’m currently reading business related books
-- 🎓 I am currently looking forward to writing NVIDIA Associate Data Science and Gen AI/LLM certifications exams
+- 🎓 I am currently looking forward to writing NVIDIA Certified Associate Accelerated Data Science and Gen AI/LLM certifications exams
 - 💬 Ask me about Machine Learning and Power BI
 - 📫 How to reach me: [ibikunlesgabriel@gmail.com](mailto:ibikunlesgabriel@gmail.com)
 - ⚡ Fun fact about me: I love to sightsee in my spare time. I also love reading Sci-fi books, thriller novels and  technolgy books.
 
-<div align="center"> 
-<!-- This is a comment: GitHub Stats -->
-  
-  [![](https://ghstats.dev/api/card?username=ibikunleg&theme=ocean)](https://github.com/rowkavdev/GitHub-profile-stats)
-   
-<!--[![](https://ghstats.dev/api/card?username=ibikunleg&theme=radical&size=compact&compact_count=3)](https://github.com/rowkavdev/GitHub-profile-stats)  -->
-
-[![](https://ghstats.dev/api/card?username=ibikunleg&theme=ocean&size=compact&compact_count=6)](https://github.com/rowkavdev/GitHub-profile-stats)
-
-<!-- This is a comment: Sparkline -->
-[![](https://ghstats.dev/api/sparkline?username=ibikunleg&theme=ocean&days=30&width=420)](https://github.com/rowkavdev/GitHub-profile-stats)
-
-<!-- This is a comment: Top languages -->
-![Top Languages](https://ghstats.dev/api/langs?username=ibikunleg&theme=ocean&layout=vertical_list)
-</div>
 
 
+## 🎓 **Certification**
+NVIDIA Certified Associate Accelerated Data Science:
+![alt text](<NVIDIA Badge.png>)
