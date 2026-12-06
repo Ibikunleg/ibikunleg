@@ -12,7 +12,7 @@ Here are my key skills and competencies
 - Google Looker Studio
 - Machine Learning
 - Apache Superset
-- Accelerated data science with NVIDIA's cuDF and cuML
+- Accelerated Data Science with NVIDIA's CUDA (cuDF, cuML, TensorRT)
 - Deep Learning
 - Explainable AI
 - Data Visualization
@@ -35,6 +35,7 @@ Here are my key skills and competencies
 - Time series forecasting
 - PL-SEM
 - Markdown
+
 ## 🛠️ **Tools**
 Here are the data science and data analytics tools I use efficiently
 
@@ -76,7 +77,9 @@ Here are the data science and data analytics tools I use efficiently
 
 ## 👨‍💻 **Articles**
   Here are some of my articles
-  
+
+  - <b> Accelerate Data Science </b>: [Benchmarking ](https://www.linkedin.com/pulse/many-to-many-relationships-power-bi-bridge-table-rescue-gabriel/)
+
   -  <b> Power BI </b>: [Many-to-many Relationships in Power BI: Bridge Table to the Rescue](https://www.linkedin.com/pulse/many-to-many-relationships-power-bi-bridge-table-rescue-gabriel/)
 
   -  <b> PL-SEM </b>: [PL-SEM: Indeed a Silver Bullet?](https://www.linkedin.com/pulse/pl-sem-method-analysis-indeed-silver-bullet-ibikunle-gabriel-tjs0f)
@@ -101,5 +104,13 @@ Here are the data science and data analytics tools I use efficiently
 
 
 ## 🎓 **Certification**
-NVIDIA Certified Associate Accelerated Data Science:
-![alt text](<NVIDIA Badge.png>)
+- NVIDIA Certified Associate Accelerated Data Science
+
+
+
+## 🎓📛 **Certification Badges**
+<p align="center">
+  <img src="NVIDIA Badge.png" 
+       alt="NVIDIA Certification Badge" 
+       width="300" />
+</p>
