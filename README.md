@@ -58,6 +58,9 @@ Here are the data science and data analytics tools I use efficiently
 
   ## 👨‍💻 **Projects**
   Here are some of my projects  
+
+    - <b> Accelerate Data Science </b>: [GPU Accelerated Sales Analytics](https://github.com/Ibikunleg/breast-cancer-prediction-with-pyspark-and-streamlit)
+
     - <b> Distributed Machine Learning </b>: [breast-cancer-prediction-with-pyspark-and-streamlit](https://github.com/Ibikunleg/breast-cancer-prediction-with-pyspark-and-streamlit)
   - <b> ML Classification Task </b>: [Prediction of treatment discontinuation castration resistance prostate cancer](https://github.com/Ibikunle-g/prediction-of-treatment-discontinuation-for-metastatic-castration-resistance-prostate-cancer)
   - <b> ML Classification Task </b>: [Customer Churn Prediction - Telco Company](https://github.com/Ibikunle-g/CUSTOMER_CHURN_PREDICTION_TELCO)
@@ -78,7 +81,9 @@ Here are the data science and data analytics tools I use efficiently
 ## 👨‍💻 **Articles**
   Here are some of my articles
 
-  - <b> Accelerate Data Science </b>: [Benchmarking ](https://www.linkedin.com/pulse/many-to-many-relationships-power-bi-bridge-table-rescue-gabriel/)
+  - <b> Accelerate Data Science </b>: [Benchmarking cuDF and Pandas](https://www.linkedin.com/pulse/many-to-many-relationships-power-bi-bridge-table-rescue-gabriel/)
+
+    - <b> Effective file management in WSL </b>: [Benchmarking cuDF and Pandas](https://www.linkedin.com/pulse/many-to-many-relationships-power-bi-bridge-table-rescue-gabriel/)
 
   -  <b> Power BI </b>: [Many-to-many Relationships in Power BI: Bridge Table to the Rescue](https://www.linkedin.com/pulse/many-to-many-relationships-power-bi-bridge-table-rescue-gabriel/)
 
@@ -109,6 +114,7 @@ Here are the data science and data analytics tools I use efficiently
 
 
 ## 🎓📛 **Certification Badges**
+
 <p align="center">
   <img src="NVIDIA Badge.png" 
        alt="NVIDIA Certification Badge" 
