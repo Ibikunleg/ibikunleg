@@ -59,9 +59,9 @@ Here are the data science and data analytics tools I use efficiently
   ## 👨‍💻 **Projects**
   Here are some of my projects  
 
-    - <b> Accelerate Data Science </b>: [GPU Accelerated Sales Analytics](https://github.com/Ibikunleg/breast-cancer-prediction-with-pyspark-and-streamlit)
+  - <b> Accelerate Data Science </b>: [GPU Accelerated Sales Analytics](https://github.com/Ibikunleg/breast-cancer-prediction-with-pyspark-and-streamlit)
 
-    - <b> Distributed Machine Learning </b>: [breast-cancer-prediction-with-pyspark-and-streamlit](https://github.com/Ibikunleg/breast-cancer-prediction-with-pyspark-and-streamlit)
+  - <b> Distributed Machine Learning </b>: [breast-cancer-prediction-with-pyspark-and-streamlit](https://github.com/Ibikunleg/breast-cancer-prediction-with-pyspark-and-streamlit)
   - <b> ML Classification Task </b>: [Prediction of treatment discontinuation castration resistance prostate cancer](https://github.com/Ibikunle-g/prediction-of-treatment-discontinuation-for-metastatic-castration-resistance-prostate-cancer)
   - <b> ML Classification Task </b>: [Customer Churn Prediction - Telco Company](https://github.com/Ibikunle-g/CUSTOMER_CHURN_PREDICTION_TELCO)
   -  <b> AI/ML Regression Task </b>: [Air Quality Index](https://github.com/Ibikunle-g/AI_ML--AIR-QUALITY-INDEX)
@@ -83,13 +83,13 @@ Here are the data science and data analytics tools I use efficiently
 
   - <b> Accelerate Data Science </b>: [Benchmarking cuDF and Pandas](https://www.linkedin.com/pulse/many-to-many-relationships-power-bi-bridge-table-rescue-gabriel/)
 
-  - <b> Effective file management in WSL </b>: [Benchmarking cuDF and Pandas](https://www.linkedin.com/pulse/many-to-many-relationships-power-bi-bridge-table-rescue-gabriel/)
+  - <b> File management </b>: [BEffective file management in in Linux: For those who use WSL](https://www.linkedin.com/pulse/many-to-many-relationships-power-bi-bridge-table-rescue-gabriel/)
 
   -  <b> Power BI </b>: [Many-to-many Relationships in Power BI: Bridge Table to the Rescue](https://www.linkedin.com/pulse/many-to-many-relationships-power-bi-bridge-table-rescue-gabriel/)
 
   -  <b> PL-SEM </b>: [PL-SEM: Indeed a Silver Bullet?](https://www.linkedin.com/pulse/pl-sem-method-analysis-indeed-silver-bullet-ibikunle-gabriel-tjs0f)
 
--  <b> Power BI </b>: [The Date Table Dilemma: Adding Time Intelligence to Your Report](https://www.linkedin.com/posts/ibikunle-gabriel_powerbi-dax-powerbi-activity-7346296859960709123-bbnp?utm_source=share&utm_medium=member_desktop&rcm=ACoAACBudHQBqOToWG608ND9KFur-wPFfODNFRE)
+  -  <b> Power BI </b>: [The Date Table Dilemma: Adding Time Intelligence to Your Report](https://www.linkedin.com/posts/ibikunle-gabriel_powerbi-dax-powerbi-activity-7346296859960709123-bbnp?utm_source=share&utm_medium=member_desktop&rcm=ACoAACBudHQBqOToWG608ND9KFur-wPFfODNFRE)
 
  ##  🌐 **Connect with Me**
  <a href="https://www.linkedin.com/in/ibikunle-gabriel"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
