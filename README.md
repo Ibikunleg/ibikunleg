@@ -83,7 +83,7 @@ Here are the data science and data analytics tools I use efficiently
 
   - <b> Accelerate Data Science </b>: [Benchmarking cuDF and Pandas](https://www.linkedin.com/pulse/many-to-many-relationships-power-bi-bridge-table-rescue-gabriel/)
 
-    - <b> Effective file management in WSL </b>: [Benchmarking cuDF and Pandas](https://www.linkedin.com/pulse/many-to-many-relationships-power-bi-bridge-table-rescue-gabriel/)
+  - <b> Effective file management in WSL </b>: [Benchmarking cuDF and Pandas](https://www.linkedin.com/pulse/many-to-many-relationships-power-bi-bridge-table-rescue-gabriel/)
 
   -  <b> Power BI </b>: [Many-to-many Relationships in Power BI: Bridge Table to the Rescue](https://www.linkedin.com/pulse/many-to-many-relationships-power-bi-bridge-table-rescue-gabriel/)
 
@@ -99,10 +99,10 @@ Here are the data science and data analytics tools I use efficiently
 
 ##  💫 **About Me**
 
-- 🔭 I’m currently working as a Power BI developer at KPMG, a Big 4 consulting firm
-- 🌱 I’m currently reading business related books
-- 🎓 I am currently looking forward to writing NVIDIA Certified Associate Accelerated Data Science and Gen AI/LLM certifications exams
-- 💬 Ask me about Machine Learning and Power BI
+- 🔭 I’m currently working as a Power BI developer at KPMG, a Big 4 consulting firm.
+- 🌱 I’m currently Devop and Deep Learning books.
+- 🎓 I'm currently looking forward to writing NVIDIA Certified Associate Generative AI LLMs (NCA-GENL) exam.
+- 💬 Ask me about Machine Learning and Power BI.
 - 📫 How to reach me: [ibikunlesgabriel@gmail.com](mailto:ibikunlesgabriel@gmail.com)
 - ⚡ Fun fact about me: I love to sightsee in my spare time. I also love reading Sci-fi books, thriller novels and  technolgy books.
 
