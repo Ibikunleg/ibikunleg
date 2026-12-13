@@ -115,7 +115,7 @@ Here are the data science and data analytics tools I use efficiently
 ## 🎓📛 **Certification Badges**
 
 <p align="center">
-  <img src="images\NVIDIA - NCA - ADS.png.png" 
+  <img src="images\NVIDIA - NCA - ADS.png" 
        alt="NVIDIA Certification Badge" 
        width="300" />
 </p>
