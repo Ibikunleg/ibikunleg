@@ -110,13 +110,19 @@ Here are the data science and data analytics tools I use efficiently
 
 ## 🎓 **Certification**
 - NVIDIA Certified Associate Accelerated Data Science
-
-
+- NVIDIA Certified Associate Generative AI LLM
 
 ## 🎓📛 **Certification Badges**
 
 <p align="center">
-  <img src="NVIDIA Badge.png" 
+  <img src="\\wsl.localhost\Ubuntu-26.04\home\ibikunle\cloned-repos\ibikunleg\images\NVIDIA - NCA - ADS.png.png" 
+       alt="NVIDIA Certification Badge" 
+       width="300" />
+</p>
+
+
+<p align="center">
+  <img src="\\wsl.localhost\Ubuntu-26.04\home\ibikunle\cloned-repos\ibikunleg\images\NVIDIA - NCA -  GENL.png" 
        alt="NVIDIA Certification Badge" 
        width="300" />
 </p>
