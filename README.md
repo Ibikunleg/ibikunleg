@@ -115,14 +115,14 @@ Here are the data science and data analytics tools I use efficiently
 ## 🎓📛 **Certification Badges**
 
 <p align="center">
-  <img src="\\wsl.localhost\Ubuntu-26.04\home\ibikunle\cloned-repos\ibikunleg\images\NVIDIA - NCA - ADS.png.png" 
+  <img src="images\NVIDIA - NCA - ADS.png.png" 
        alt="NVIDIA Certification Badge" 
        width="300" />
 </p>
 
 
 <p align="center">
-  <img src="\\wsl.localhost\Ubuntu-26.04\home\ibikunle\cloned-repos\ibikunleg\images\NVIDIA - NCA -  GENL.png" 
+  <img src="images\NVIDIA - NCA -  GENL.png" 
        alt="NVIDIA Certification Badge" 
        width="300" />
 </p>
