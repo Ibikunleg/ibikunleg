@@ -36,6 +36,55 @@ Here are my key skills and competencies
 - PL-SEM
 - Markdown
 
+
+
+
+<table>
+  <tr>
+    <td width="50%">
+      <ul>
+	<li>Accelerated data science with NVIDIA's RAPID (CUDA: cuDF, cuML, TensorRT)</li>
+        <li>Database administration with SQL</li>
+        <li>Microsoft Power BI</li>
+        <li>VBA</li>
+        <li>Python Programming</li>
+        <li>R Programming</li>
+	<li>Data analysis with Eviews, Stata, and SPSS</li>
+	<li>Google Looker Studio</li>
+	<li>Machine Learning</li>
+	<li>Apache Superset</li>
+	<li>Bash scripting and cron automation</li>
+	<li>DeeP Learning</li>
+	<li>Git and GitHub</li>
+	<li>Dashboard and report creation</li>
+      </ul>
+    </td>
+    <td width="50%">
+      <ul>
+        <li>Explainable AI</li>
+        <li>Data visualization</li>
+	<li>Qualitative data analysis</li>
+        <li>Linux Administration</li>
+	<li>Financial modeling</li>
+	<li>Taguette</li>
+	<li>DevOPs</li>
+	<li>DuckDB</li>
+	<li>Metabase</li>
+	<li>Google Cloud Platform</li>
+	<li>MLOPst</li>
+	<li>Grafana</li>
+	<li>Prometheus</li>
+	<li>Streamlit</li>
+	<li>PL-SEM</li>
+	<li>Time series forecasting</li>
+	<li>Markdown</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+
+
 ## 🛠️ **Tools**
 Here are the data science and data analytics tools I use efficiently
 
