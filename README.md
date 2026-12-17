@@ -3,41 +3,6 @@ I am a data science professional with a keen interest in data science, data anal
 
 ## 🚀🦾 **Skills and Competencies**
 Here are my key skills and competencies 
-- Database administration with SQL
-- Microsoft Power BI
-- VBA
-- Python Programming
-- R Programming
-- Data analysis with Eviews, Stata and SPSS
-- Google Looker Studio
-- Machine Learning
-- Apache Superset
-- Accelerated Data Science with NVIDIA's CUDA (cuDF, cuML, TensorRT)
-- Deep Learning
-- Explainable AI
-- Data Visualization
-- Bash scripting and cron automation
-- Dashboard and report creation 
-- Qualitative data analysis
-- Financial modeling
-- Git & GitHub
-- Taguette 
-- DevOP
-- Duckdb
-- Metabase
-- MLOP
-- Google Cloud Platform (GCP)
-- Grafana
-- Prometheus
-- Streamlit
-- Docker
-- Kubernetes
-- Time series forecasting
-- PL-SEM
-- Markdown
-
-
-
 
 <table>
   <tr>
@@ -159,7 +124,7 @@ Here are the data science and data analytics tools I use efficiently
 
 ## 🎓 **Certification**
 - NVIDIA Certified Associate Accelerated Data Science
-- NVIDIA Certified Associate Generative AI LLM
+- NVIDIA Certified Associate Generative AI LLMs
 
 ## 🎓📛 **Certification Badges**
 
