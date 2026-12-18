@@ -3,7 +3,6 @@ I am a data science professional with a keen interest in data science, data anal
 
 ## 🚀🦾 **Skills and Competencies**
 Here are my key skills and competencies 
-
 <table>
   <tr>
     <td width="50%">
@@ -26,6 +25,7 @@ Here are my key skills and competencies
     </td>
     <td width="50%">
       <ul>
+      
         <li>Explainable AI</li>
         <li>Data visualization</li>
 	<li>Qualitative data analysis</li>
