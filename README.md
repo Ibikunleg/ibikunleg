@@ -2,7 +2,7 @@
 I am a data science professional with a keen interest in data science, data analytics, business intelligence, Machine Learning, Deep Learning and Cloud Computing. I'm deeply committed to solving complex problems, exploring new technologies, building pragmatic projects and sharing my knowledge of the beautiful and expansive world of data.
 
 ## 🚀🦾 **Skills and Competencies**
-Here are my key skills and competencies 
+Here are my key skills and competencies:
 <table>
   <tr>
     <td width="50%">
@@ -25,7 +25,6 @@ Here are my key skills and competencies
     </td>
     <td width="50%">
       <ul>
-      
         <li>Explainable AI</li>
         <li>Data visualization</li>
 	<li>Qualitative data analysis</li>
