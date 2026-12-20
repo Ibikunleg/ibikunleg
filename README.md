@@ -7,45 +7,49 @@ Here are my key skills and competencies:
   <tr>
     <td width="50%">
       <ul>
-	<li>Accelerated data science with NVIDIA's RAPID (CUDA: cuDF, cuML, TensorRT)</li>
+	      <li>Accelerated data science with NVIDIA's RAPID (CUDA: cuDF, cuML, TensorRT)</li>
         <li>Database administration with SQL</li>
         <li>Microsoft Power BI</li>
         <li>VBA</li>
         <li>Python Programming</li>
         <li>R Programming</li>
-	<li>Data analysis with Eviews, Stata, and SPSS</li>
-	<li>Google Looker Studio</li>
-	<li>Machine Learning</li>
-	<li>Apache Superset</li>
-	<li>Bash scripting and cron automation</li>
-	<li>DeeP Learning</li>
-	<li>Git and GitHub</li>
-	<li>Dashboard and report creation</li>
+	      <li>Data analysis with Eviews, Stata, and SPSS</li>
+	      <li>Google Looker Studio</li>
+	      <li>Machine Learning</li>
+	      <li>Apache Superset</li>
+	      <li>Bash scripting and cron automation</li>
+	      <li>DeeP Learning</li>
+	      <li>Git and GitHub</li>
+	      <li>Dashboard and report creation</li>
       </ul>
     </td>
     <td width="50%">
       <ul>
         <li>Explainable AI</li>
         <li>Data visualization</li>
-	<li>Qualitative data analysis</li>
+	      <li>Qualitative data analysis</li>
         <li>Linux Administration</li>
-	<li>Financial modeling</li>
-	<li>Taguette</li>
-	<li>DevOPs</li>
-	<li>DuckDB</li>
-	<li>Metabase</li>
-	<li>Google Cloud Platform</li>
-	<li>MLOPst</li>
-	<li>Grafana</li>
-	<li>Prometheus</li>
-	<li>Streamlit</li>
-	<li>PL-SEM</li>
-	<li>Time series forecasting</li>
-	<li>Markdown</li>
+	      <li>Financial modeling</li>
+	      <li>Taguette</li>
+	      <li>DevOPs</li>
+	      <li>DuckDB</li>
+	      <li>Metabase</li>
+	      <li>Google Cloud Platform</li>
+	      <li>MLOPs</li>
+	      <li>Grafana</li>
+	      <li>Prometheus</li>
+	      <li>Streamlit</li>
+	      <li>PL-SEM</li>
+	      <li>Time series forecasting</li>
+	      <li>Markdown</li>
       </ul>
     </td>
   </tr>
 </table>
+
+
+![Profile Views](https://komarev.com/ghpvc/?username=ibikunleg&color=green)
+
 
 
 
@@ -107,7 +111,7 @@ Here are the data science and data analytics tools I use efficiently
  ##  🌐 **Connect with Me**
  <a href="https://www.linkedin.com/in/ibikunle-gabriel"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://kaggle.com/ibikunlegabriel"><img src="https://img.shields.io/badge/-Kaggle-20BEFF?&style=for-the-badge&logo=kaggle&logoColor=white" /></a>
-<a href="https://x.com/IBK_data"><img src="https://img.shields.io/badge/-X-000000?&style=for-the-badge&logo=x&logoColor=white" /></a>
+<a href="https://x.com/ibikunleg0"><img src="https://img.shields.io/badge/-X-000000?&style=for-the-badge&logo=x&logoColor=white" /></a>
 
 
 ##  💫 **About Me**
