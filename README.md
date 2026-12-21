@@ -145,7 +145,7 @@ Here are the data science and data analytics tools I use efficiently
        width="300" />
 </p>
 
-
+---
 
 ## 📊 GitHub Analytics
 
