@@ -25,6 +25,7 @@ Here are my key skills and competencies:
     </td>
     <td width="50%">
       <ul>
+        <li> </li>
         <li>Explainable AI</li>
         <li>Data visualization</li>
 	      <li>Qualitative data analysis</li>
@@ -143,3 +144,21 @@ Here are the data science and data analytics tools I use efficiently
        alt="NVIDIA Certification Badge" 
        width="300" />
 </p>
+
+
+
+## 📊 GitHub Analytics
+
+<div align="center">
+  <img src="https://github-readme-stats-virid-five-71fhjz31cy.vercel.app/api?username=ibikunleg&show_icons=true&theme=dark&title_color=16a34a&icon_color=16a34a&bg_color=0d1117&count_private=true" alt="GitHub Stats" height="180" style="margin: 0 10px;"/>
+  
+  <img src="https://github-readme-stats-virid-five-71fhjz31cy.vercel.app/api/top-langs/?username=ibikunleg&layout=compact&theme=dark&title_color=16a34a&bg_color=0d1117&langs_count=10" alt="Top Languages" height="180" style="margin: 0 10px;"/>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=ibikunleg&theme=dark&background=0d1117&ring=16a34a&fire=16a34a&currStreakNum=16a34a&sideNums=ffffff&sideLabels=ffffff&dates=ffffff" alt="GitHub Streak"/>
+</div>
+
+<br>
