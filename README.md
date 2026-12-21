@@ -7,8 +7,8 @@ Here are my key skills and competencies:
   <tr>
     <td width="50%">
       <ul>
-	      <li>Accelerated data science with NVIDIA's RAPID (CUDA: cuDF, cuML, TensorRT)</li>
         <li>Database administration with SQL</li>
+	      <li>Accelerated data science with NVIDIA's RAPID (CUDA: cuDF, cuML, TensorRT)</li>
         <li>Microsoft Power BI</li>
         <li>VBA</li>
         <li>Python Programming</li>
@@ -25,7 +25,6 @@ Here are my key skills and competencies:
     </td>
     <td width="50%">
       <ul>
-        <li> </li>
         <li>Explainable AI</li>
         <li>Data visualization</li>
 	      <li>Qualitative data analysis</li>
